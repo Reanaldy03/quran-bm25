@@ -1,0 +1,8 @@
+[basic] selesai (105s)
+self-retrieval check: {'top1': 0.06077613855035279, 'top10': 0.15346375881975624, 'median_rank': 734.0}
+[stopword] selesai (125s)
+[stemming] selesai (319s)
+[stopword+stemming] selesai (338s)
+terbaik: stemming k1=0.9 b=0.0 ndcg10=0.0018
+default: ndcg10=0.0008; Wilcoxon AP p=5.818e-142 (stat=60623.0)
+tersimpan: output/results_translation.json, output/results_translation.csv (340s)

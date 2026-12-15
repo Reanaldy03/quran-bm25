@@ -1,0 +1,66 @@
+{
+ "n_docs": 6236,
+ "n_surahs": 114,
+ "n_queries": 13576,
+ "n_unique_target_docs": 5567,
+ "max_queries_per_target": 6,
+ "query_words": {
+  "mean": 13.6,
+  "median": 11.0,
+  "min": 5,
+  "max": 137
+ },
+ "templates": {
+  "Terjemahkan ayat ini": 5407,
+  "Tafsirkan ayat ini": 5407,
+  "Terjemahkan": 1381,
+  "Tafsirkan": 1381
+ },
+ "fields": {
+  "translation": {
+   "docs_nonempty": 6236,
+   "chars": {
+    "mean": 177.0,
+    "median": 147.0,
+    "min": 6,
+    "max": 1620
+   },
+   "words": {
+    "mean": 23.7,
+    "median": 20.0,
+    "min": 1,
+    "max": 218
+   }
+  },
+  "tafsir_wajiz": {
+   "docs_nonempty": 6236,
+   "chars": {
+    "mean": 464.6,
+    "median": 392.0,
+    "min": 6,
+    "max": 3623
+   },
+   "words": {
+    "mean": 64.3,
+    "median": 55.0,
+    "min": 2,
+    "max": 488
+   }
+  },
+  "tafsir_tahlili": {
+   "docs_nonempty": 6236,
+   "chars": {
+    "mean": 1575.2,
+    "median": 1130.5,
+    "min": 63,
+    "max": 19494
+   },
+   "words": {
+    "mean": 213.5,
+    "median": 154.0,
+    "min": 7,
+    "max": 2627
+   }
+  }
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "field": "tafsir_tahlili",
+ "config": {
+  "preprocess": "stopword",
+  "k1": 0.9,
+  "b": 0.75
+ },
+ "groups": {
+  "query_berisi_teks_ayat": {
+   "n_queries": 10814,
+   "map": 0.0079,
+   "ndcg10": 0.0084,
+   "mrr10": 0.0063,
+   "recall100": 0.0425
+  },
+  "query_referensi_surah_ayat": {
+   "n_queries": 2762,
+   "map": 0.007,
+   "ndcg10": 0.0071,
+   "mrr10": 0.0051,
+   "recall100": 0.0615
+  }
+ }
+}

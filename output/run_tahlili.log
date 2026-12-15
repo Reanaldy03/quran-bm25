@@ -1,0 +1,7 @@
+[basic] selesai (166s)
+[stopword] selesai (272s)
+[stemming] selesai (1417s)
+[stopword+stemming] selesai (1473s)
+terbaik: stopword k1=0.9 b=0.75 ndcg10=0.0081
+default: ndcg10=0.0079; Wilcoxon AP p=0.8419 (stat=1460263.0)
+tersimpan: output/results_tafsir_tahlili.json, output/results_tafsir_tahlili.csv (1477s)

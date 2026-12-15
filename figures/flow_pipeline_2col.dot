@@ -1,0 +1,21 @@
+digraph Alur {
+  rankdir=LR;
+  graph [fontname="Helvetica", bgcolor="white", pad="0.08", nodesep=0.12, ranksep=0.18];
+  node [fontname="Helvetica", shape=box, style="rounded,filled", fillcolor="#ffffff", color="#2d3142", penwidth=0.8, fontsize=7, margin="0.06,0.035"];
+  edge [color="#4f5d75", arrowsize=0.5, penwidth=0.8];
+
+  mulai [label="Mulai", shape=oval, style="filled", fillcolor="#e6e6e6", penwidth=0.8];
+
+  d [label="Tahap 1 · Data\n6.236 ayat\n114 surah", fillcolor="#f5f5f5"];
+  r [label="Resolusi ayat\n13.576 query\n+ qrels", fillcolor="#bf4520", fontcolor="#ffffff", color="#bf4520", penwidth=1.1];
+  p [label="Tahap 2\nPraproses\n4 konfigurasi"];
+  i [label="Tahap 3 · Indeks\nBM25 k1 x b\n+ TF-IDF", fillcolor="#fdf1ec", color="#bf4520", penwidth=1.1];
+  e [label="Tahap 4 · Evaluasi\nMAP, nDCG@10\nWilcoxon, error"];
+
+  selesai [label="Selesai", shape=oval, style="filled", fillcolor="#e6e6e6", penwidth=0.8];
+
+  mulai -> d -> r -> p;
+  p -> i [color="#bf4520", penwidth=1.1];
+  i -> e [color="#bf4520", penwidth=1.1];
+  e -> selesai;
+}

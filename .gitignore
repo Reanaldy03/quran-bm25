@@ -1,0 +1,13 @@
+# naskah jurnal tidak diunggah
+paper/
+output/*.docx
+output/*.pdf
+
+# dependensi lokal & cache
+.pylib/
+__pycache__/
+*.pyc
+
+# hasil sweep besar (bisa dibuat ulang dari skrip)
+output/results_tafsir_tahlili.json
+output/results_translation.json

@@ -1,0 +1,87 @@
+# Template Jurnal Ilmiah FKIP Unikarta
+URL: https://fkip.unikarta.ac.id/wp-content/uploads/2026/06/Template_Jurnal_Ilmiah_FKIP.pdf
+
+## [JUDUL ARTIKEL JURNAL MAKSIMAL 15 KATA DALAM BAHASA INDONESIA, BOLD, UPPERCASE, TIMS NEW ROMAN 14PT]
+
+[English Title Goes Here: Capitalize Each Word, Italic, 12pt, Maximum 15 Words]
+
+Nama Penulis Pertama1, Nama Penulis Kedua2
+
+1Nama Prodi/Jurusan, Fakultas, Nama Universitas, Kota, Negara 2Nama Lembaga/Afiliasi Kedua, Kota, Negara email.penulis1@domain.com, email.penulis2@domain.com
+
+ABSTRAK 
+Abstrak ditulis menggunakan bahasa Indonesia dengan font Times New Roman ukuran 10pt, spasi tunggal. Teks abstrak 
+harus menyajikan ringkasan singkat mengenai latar belakang masalah penelitian, tujuan utama penelitian, metodologi 
+yang digunakan (desain, sampel, instrumen, dan teknik analisis), hasil temuan krusial secara empiris, serta kesimpulan 
+akhir. Abstrak tidak boleh mengandung kutipan pustaka, rumus matematis, ataupun singkatan yang tidak umum. 
+Panjang abstrak berkisar antara 150 hingga 250 kata dalam satu paragraf tunggal bersambung. 
+Kata Kunci: Kata Kunci Satu; Kata Kunci Dua; Maksimal Lima Kata Kunci (Dipisahkan Titik Koma) 
+ABSTRACT 
+The abstract must be written in English using Times New Roman font, size 10pt, single spacing, and italicized. It should 
+comprehensive yet concisely encapsulate the research background, the primary objective, research methodology 
+(including design, participants, instruments, and data analysis approach), key empirical findings, and ultimate 
+conclusions. No citations, mathematical equations, or non-standard abbreviations are permitted. The length should be 
+between 150 to 250 words within a single paragraph. 
+Keywords: First Keyword; Second Keyword; Maximum Five Keywords (Separated by Semicolons) 
+I. PENDAHULUAN 
+Bagian pendahuluan memuat latar belakang masalah penelitian, urgensi atau rasionalisasi pelaksanaan 
+penelitian, gap analysis (kesenjangan antara teori/harapan dengan realitas di lapangan), serta telaah pustaka 
+ringkas yang memosisikan penelitian ini di antara penelitian terdahulu. Penulis harus dengan jelas 
+menyatakan kebaruan ilmiah (*novelty*) serta tujuan akhir dari penelitian ini di akhir bagian pendahuluan. 
+Penyusunan naskah menggunakan kertas ukuran A4 dengan margin standar 2.5 cm atas/bawah dan 2 
+cm kiri/kanan. Paragraf baru ditulis menjorok ke dalam (indent) sebesar 1 cm dari batas kiri teks. Seluruh 
+badan teks utama menggunakan ukuran font 11pt dengan perataan kanan-kiri (*justify*). 
+
+II. TINJAUAN PUSTAKA (ATAU LANDASAN TEORI) Tinjauan pustaka menguraikan teori-teori primer, konsep, model, serta hasil penelitian terdahulu yang relevan dan dijadikan landasan utama dalam memecahkan masalah penelitian. Bagian ini juga dapat memuat kerangka berpikir penelitian atau hipotesis jika penelitian menggunakan pendekatan kuantitatif.
+
+A. Format Sub-Bab Pertama 
+Jika memerlukan sub-bab, penomoran ditulis menggunakan huruf kapital (A, B, C, dst.) dengan font 
+tebal (*bold*). Penulisan paragraf setelah sub-bab tetap mengikuti aturan awal, yaitu menjorok ke dalam 1 
+cm pada baris pertama kalimat baru. 
+B. Pengutipan Referensi 
+Sistem pengutipan disarankan menggunakan aplikasi manajemen referensi standar (seperti Mendeley, 
+Zotero, atau EndNote) dengan format APA (*American Psychological Association*) Edisi Terbaru. Contoh 
+kutipan dalam teks untuk satu penulis (Raihan, 2026), dua penulis (Assiddiqie & Jessica, 2025), atau lebih 
+dari dua penulis (Raihan et al., 2026). 
+III. METODOLOGI PENELITIAN 
+Metodologi menjelaskan secara terperinci jalur langkah yang diambil oleh peneliti untuk 
+melaksanakan eksperimen atau investigasi. Elemen wajib di dalamnya meliputi: desain penelitian, populasi 
+dan sampel (atau subjek penelitian), teknik pengumpulan data, instrumen yang digunakan, serta metode 
+analisis data statistika atau kualitatif yang diterapkan. 
+Apabila dalam metodologi terdapat penulisan rumus atau persamaan matematika, persamaan tersebut 
+wajib ditulis terpisah dari baris teks utama, diletakkan di tengah (center), dan diberi nomor urut persamaan 
+menggunakan tanda kurung siku atau kurung biasa di margin kanan seperti contoh Persamaan (1): 
+
+Q = α × ΔP + Σ(ψi × Xi)
+
+Keterangan rumus dituliskan langsung di bawah persamaan tanpa menggunakan baris kosong baru jika diperlukan untuk mendefinisikan variabel α, ΔP, atau ψi.
+
+IV. HASIL DAN PEMBAHASAN 
+Bagian hasil memaparkan temuan empiris secara objektif tanpa interpretasi subjektif dari penulis. Data 
+dapat disajikan dalam bentuk teks naratif, tabel, atau grafik/bagan. Pembahasan ditujukan untuk memaknai 
+hasil tersebut, membandingkannya dengan teori serta hasil penelitian terdahulu yang telah dipaparkan pada 
+tinjauan pustaka, serta mengemukakan implikasi temuan. 
+
+Tabel 1. Format Penulisan Judul Tabel Standar Akademik Jurnal
+
+| No. | Variabel Penelitian | Nilai Rata-rata (Mean) | Kategori Kelayakan |
+| --- | --- | --- | --- |
+| 1. | Media Pembelajaran Berbasis Web | 87,50% | Sangat Layak |
+| 2. | Materi Interaktif Konten Riset | 82,15% | Sangat Layak |
+| 3. | Evaluasi Mandiri Mahasiswa | 79,40% | Layak |
+
+Sumber: Data Primer Diolah Hasil Kuesioner (2026)
+
+Tabel wajib menggunakan format garis horizontal minimal (pola *open table* atau tabel klasik tanpa garis vertikal luar) seperti contoh Tabel 1 di atas. Setiap tabel harus dirujuk di dalam teks sebelum tabel tersebut ditampilkan (misalnya: "...seperti yang tertera pada Tabel 1").
+
+V. KESIMPULAN DAN SARAN Kesimpulan menyajikan jawaban singkat atas pertanyaan penelitian atau tujuan penelitian yang telah dirumuskan pada pendahuluan. Kesimpulan bukan sekadar mengulang data hasil statistika atau ringkasan hasil secara mentah, melainkan sebuah sintesis ilmiah. Saran memuat rekomendasi aplikatif bagi pemangku kepentingan atau bagi peneliti selanjutnya untuk pengembangan riset di masa mendatang.
+
+UCAPAN TERIMA KASIH (JIKA ADA) Bagian ini bersifat opsional. Ditujukan kepada lembaga pemberi dana hibah penelitian (*grant sponsor*), teknisi laboratorium, atau pihak eksternal yang berkontribusi nyata selama penelitian berlangsung.
+
+DAFTAR PUSTAKA 
+Assiddiqie, R. R., & Jessica, J. (2025). Optimalisasi Manajemen Repositori Digital Berbasis Open Source pada 
+Pendidikan Tinggi. Jurnal Teknologi Informasi Pendidikan, 12(2), 145-158. 
+Raihan, R. A. (2026). Analisis Tingkat Kesesuaian Antara Estimasi Smartwatch dengan Perhitungan Manual 
+Berbasis MET (Skripsi Ditelaah, FKIP Universitas Kutai Kartanegara). Repositori Unikarta. 
+WPMU DEV. (2026). Advanced Form Management and Cloud Data Integration in WordPress Environment. 
+Academic Press.

@@ -1,0 +1,116 @@
+{
+ "field": "tafsir_tahlili",
+ "best_config": {
+  "preprocess": "stopword",
+  "k1": 0.9,
+  "b": 0.75,
+  "ndcg10": 0.008137508796057001,
+  "map": 0.00767231045925276,
+  "mrr10": 0.006079238806109754
+ },
+ "categories": {
+  "low_rank": 10180,
+  "no_overlap": 3194,
+  "hit@10": 202
+ },
+ "n_queries": 13576,
+ "mean_token_overlap_with_gold": 0.12883753036917922,
+ "per_template": {
+  "Terjemahkan ayat ini": {
+   "total": 5407,
+   "low_rank": 4070,
+   "no_overlap": 1255,
+   "hit@10": 82
+  },
+  "Tafsirkan ayat ini": {
+   "total": 5407,
+   "low_rank": 4070,
+   "no_overlap": 1255,
+   "hit@10": 82
+  },
+  "Terjemahkan (surah/ayat)": {
+   "total": 1381,
+   "low_rank": 1020,
+   "no_overlap": 342,
+   "hit@10": 19
+  },
+  "Tafsirkan (surah/ayat)": {
+   "total": 1381,
+   "low_rank": 1020,
+   "no_overlap": 342,
+   "hit@10": 19
+  }
+ },
+ "examples": [
+  {
+   "query": "Terjemahkan ayat ini بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ",
+   "gold_doc": 1,
+   "rank": 2222,
+   "overlap": 0.833,
+   "template": "Terjemahkan ayat ini"
+  },
+  {
+   "query": "Tafsirkan ayat ini بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ",
+   "gold_doc": 1,
+   "rank": 2222,
+   "overlap": 0.833,
+   "template": "Tafsirkan ayat ini"
+  },
+  {
+   "query": "Terjemahkan ayat ini اَلْحَمْدُ لِلّٰهِ رَبِّ الْعٰلَمِيْنَۙ",
+   "gold_doc": 2,
+   "rank": 3680,
+   "overlap": 0.167,
+   "template": "Terjemahkan ayat ini"
+  },
+  {
+   "query": "Tafsirkan ayat ini اَلْحَمْدُ لِلّٰهِ رَبِّ الْعٰلَمِيْنَۙ",
+   "gold_doc": 2,
+   "rank": 3680,
+   "overlap": 0.167,
+   "template": "Tafsirkan ayat ini"
+  },
+  {
+   "query": "Terjemahkan ayat ini الرَّحْمٰنِ الرَّحِيْمِۙ",
+   "gold_doc": 3,
+   "rank": 3784,
+   "overlap": 0.25,
+   "template": "Terjemahkan ayat ini"
+  },
+  {
+   "query": "Tafsirkan ayat ini الرَّحْمٰنِ الرَّحِيْمِۙ",
+   "gold_doc": 3,
+   "rank": 3784,
+   "overlap": 0.25,
+   "template": "Tafsirkan ayat ini"
+  },
+  {
+   "query": "Terjemahkan ayat ini مٰلِكِ يَوْمِ الدِّيْنِۗ",
+   "gold_doc": 4,
+   "rank": 1822,
+   "overlap": 0.2,
+   "template": "Terjemahkan ayat ini"
+  },
+  {
+   "query": "Tafsirkan ayat ini مٰلِكِ يَوْمِ الدِّيْنِۗ",
+   "gold_doc": 4,
+   "rank": 1822,
+   "overlap": 0.2,
+   "template": "Tafsirkan ayat ini"
+  },
+  {
+   "query": "Terjemahkan ayat ini اِيَّاكَ نَعْبُدُ وَاِيَّاكَ نَسْتَعِيْنُۗ",
+   "gold_doc": 5,
+   "rank": 4079,
+   "overlap": 0.167,
+   "template": "Terjemahkan ayat ini"
+  },
+  {
+   "query": "Tafsirkan ayat ini اِيَّاكَ نَعْبُدُ وَاِيَّاكَ نَسْتَعِيْنُۗ",
+   "gold_doc": 5,
+   "rank": 4079,
+   "overlap": 0.167,
+   "template": "Tafsirkan ayat ini"
+  }
+ ]
+}

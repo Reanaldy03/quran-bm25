@@ -1,0 +1,95 @@
+# JUDUL NASKAH, HURUF KAPITAL, MAKSIMUM 15 KATA (Judul dalam Bahasa Inggris, Hanya Huruf Pertama yang Kapital)
+URL: https://incoma.upi.edu/file/download/Template_INCOMA_2025.docx1.pdf
+
+JUDUL NASKAH, HURUF KAPITAL, MAKSIMUM 15 KATA (Judul dalam Bahasa Inggris, Hanya Huruf Pertama yang Kapital)
+
+Penulis Pertama 1*, Penulis Kedua 2 dan Penulis Ketiga 3
+
+1Instansi/Lembaga, Alamat dengan Kota dan Kode Pos, Negara 2Departemen/Program Studi/Jurusan, Fakultas, Universitas, Kota dan Kode Pos, Negara 3Pusat Studi/Laboratorium/Divisi, Institusi/Lembaga, Kota dan Kode Pos, Negara *Corresponding author, e-mail: tidakharusselalu@penulis.pertama
+
+ABSTRACT The manuscript should be typed in 12pt Times New Roman, one and a half spaced with margins all four sides of 3 cm on standard A4 paper. Paper length for research and review article are 6-15 pages. Abstract should not exceed 250 words, one spaced. Abstract should contain Introduction (followed by the objectives), Methods, Results and Conclusion. Keywords consist of three to five words, arranged alphabetically. Keywords: alphabetically, five, three, to, words
+
+ABSTRAK Naskah harus ditulis dalam 12pt Times New Roman, diketik satu setengah spasi dengan margin 3 cm pada kertas A4. Jumlah halaman minimal 6 lembar dan maksimal 15 lembar. Abstrak tidak lebih dari 250 kata, diketik satu spasi. Abstrak harus terdiri dari latar belakang, tujuan penelitian, metode, hasil dan kesimpulan. Kata kunci minimal 3 kata dan maksimal 5 kata, disusun secara alphabet. Kata kunci: alfabet, kata, lima, tiga
+
+PENDAHULUAN Berisi latar belakang penelitian dan diakhiri dengan tujuan penelitian. Pada bagian ini perlu dijelaskan urgensi riset dan kebaruan dari riset yang dilakukan.
+
+METODE PENELITIAN Meliputi waktu dan tempat penelitian, bahan dan alat, metode penelitian, metode pengumpulan data dan metode analisis data. Metode bisa juga termasuk desain dan prosedur penelitian. Jika menggunakan peta atau gambar lokasi, harus dicantumkan dengan jelas koordinatnya.
+
+HASIL DAN PEMBAHASAN Hasil penelitian disajikan secara lengkap sesuai dengan tujuan penelitian. Pada bagian pembahasan, dibahas terlebih dahulu hasil penelitian, yang selanjutnya dibandingkan dengan hasil riset yang lain. Beberapa gaya sitasi yang diterima oleh JPK diantaranya: 1. Menurut Tarigan dan Simbolon (2019), …………… 2. Menurut Tarigan et al. (2019), ……………
+
+3. ………………………… (Tarigan et al. 2019).
+
+4. ………………………… (Tarigan dan Simbolon, 2019).
+
+Semua gambar dan tabel yang disertakan di dalam naskah harus dirujuk di dalam tulisan. Gambar diketik centre dan tidak dibingkai (border), sedangkan tabel dibuat tanpa gridlines atau garis vertikal (seperti contoh).
+
+Tabel 2. Total hasil tangkapan dominan bagan tancap selama penelitian Nama Ikan
+
+CFL Gabungan
+
+Harga (Rp/kg)
+
+Total (Rp/kg) kg (%) kg (%) CFL Gabungan Fototaksis positif
+
+| Teri | 49,70 | 5,03 | 44,06 | 4,46 | Rp 17.000,00 | Rp 844.900,00 | Rp | 749.020,00 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Tembang | 80,31 | 8,13 | 123,11 | 12,47 | Rp 3.000,00 | Rp 240.930,00 | Rp | 369.330,00 |
+| Kembung | 7,20 | 0,73 | 9,31 | 0,94 | Rp 20.000,00 | Rp 144.000,00 | Rp | 186.200,00 |
+| Selar | 15,86 | 1,61 | 27,35 | 2,77 | Rp 16.000,00 | Rp 253.760,00 | Rp | 437.600,00 |
+| Cumi | 18,94 | 1,92 | 21,34 | 2,16 | Rp 25.000,00 | Rp 473.500,00 | Rp | 533.500,00 |
+| Sub | total 172,01 | 17,42 | 225,17 | 22,80 | Rp 81.000,00 | Rp1.957.090,00 | Rp2.275.650,00 | |
+| Fototaksis | negatif | | | | | | | |
+| Pepetek | 110,31 | 11,17 | 277,84 | 28,14 | Rp 1.000,00 | Rp 110.310,00 | Rp | 277.840,00 |
+| Golok | 19,67 | 1,99 | 9,40 | 0,95 | Rp 10.000,00 | Rp 196.700,00 | Rp | 94.000,00 |
+| Rajungan | 10,01 | 1,01 | 7,12 | 0,72 | Rp 50.000,00 | Rp 500.500,00 | Rp | 356.000,00 |
+| Belanak | 13,90 | 1,41 | 6,93 | 0,70 | Rp 2.000,00 | Rp 27.800,00 | Rp | 13.860,00 |
+| Kuniran | 34,18 | 3,46 | 60,77 | 6,15 | Rp 2.000,00 | Rp 68.360,00 | Rp | 121.540,00 |
+| Lain-lain | 17,52 | 1,77 | 22,56 | 2,28 | Rp - | Rp - | Rp | - |
+| Sub | total 205,59 | 20,82 | 384,62 | 38,95 | Rp 65.000,00 | Rp 903.670,00 | Rp | 863.240,00 |
+| Total | 377,60 | 38,24 | 609,79 | 61,76 | Rp146.000,00 | Rp2.860.760,00 | Rp3.138.890,00 | |
+| | | | | KESIMPULAN | | | | |
+
+Kesimpulan harus menjawab tujuan penelitian sesuai yang tertulis di bagian pendahuluan. Ringkasan hasil dan rekomendasi bisa dimasukkan dalam kesimpulan.
+
+UCAPAN TERIMA KASIH Ucapan terima kasih boleh ada jika diperlukan. Berisi ucapan terima kasih kepada orang-orang/lembaga/instansi yang telah membantu di dalam penelitian, atau yang mendanai kegiatan penelitian.
+
+DAFTAR PUSTAKA Semua yang tertera dalam daftar pustaka harus dirujuk di dalam naskah. Kemutakhiran referensi sangat diutamakan.
+
+Daftar pustaka untuk buku: 
+Nama penulis (ditulis terbalik). Tahun terbit buku. Judul buku (ditulis miring). Kota: Nama 
+penerbit. Halaman buku. Sebagai contoh : 
+Walpole RE. 1995. Pengantar Statistik Edisi 3 Alih Bahasa: Bambang Sumantri, Jakarta: PT. 
+Gramedia Pustaka Utama. 518 hlm. 
+Nybakken. 1982. Biologi Laut Suatu Pendekatan Ekologis. (alih bahasa HM Eidman, 
+Koesbiono, Dierrich Geoffrey Bengen, Malikusworo Hutomo dan Sukristiyono 
+Sukardjo 1986). Jakarta: PT. Gramedia Pustaka Utama. 459 hlm. 
+Daftar pustaka untuk jurnal: 
+Nama penulis jurnal (ditulis terbalik). Tahun. Judul tulisan. Nama jurnal (ditulis miring) 
+volume jurnal (nomor jurnal): halaman tulisan dalam jurnal. Sebagai contoh: 
+Kim DH. 2008. Optimal Economic Fishing Efforts in Korean Common Octopus, Octopus 
+Minor Trap Fishery. Fisheries Science. 74(6): 1215-1221. 
+Budiarto A, Adrianto L, Kamal M. 2015. Status Pengelolaan Perikanan Rajungan (Potunus 
+pelagicus) dengan Pendekatan Ekosistem di Laut Jawa (WPPNRI 712). Jurnal 
+Kebijakan Perikanan Indonesia. 7(1): 9-24. 
+Daftar pustaka untuk prosiding: 
+Nama penulis (ditulis terbalik). Tahun terbit. Judul artikel. Prosiding (ditulis miring) nama 
+pertemuan ilmiah atau keduanya. Tempat pertemuan, Tanggal Pertemuan. Tempat 
+terbit: Nama penerbit. Halaman artikel. 
+Cahyadi FD. 2019. Sejarah Tsunami Di Selat Sunda Sebagai Dasar Pembangunan Wilayah 
+Pesisir Banten. Prosiding Seminar Nasional Revitalisasi Nilai Budaya dan Sejarah 
+Bahari Banten Sebagai National Character Building. Yogyakarta, 28 Juli 2007. 
+Serang: Jurusan Pendidikan Sejarah Universitas Sultan Ageng Tirtayasa. hlm 116-121. 
+
+Daftar pustaka untuk skripsi, tesis, disertasi: 
+Nama penulis (ditulis terbalik). Tahun terbit. Judul Jenis publikasi. [SKRIPSI / TESIS / 
+DISERTASI]. Tempat institusi: Nama institusi. Jumlah halaman. 
+Widiyanto K. 2006. Analisis Banjir Genangan Akibat Kenaikan Muka Air Laut di Pesisir 
+Kota Cirebon. [TESIS]. Yogyakarta : Fakultas Geografi, Universitas Gadjah Mada. 
+129 hlm. 
+Daftar pustaka untuk dokumen dalam publikasi online: 
+Nama penulis/organisasi. Tahun Publikasi. Link publikasi. [diakses tanggal bulan tahun] 
+[FAO] Food And Agriculture Organization. 2003. The Ecosystem Approach to Fisheries. 
+FAO Technical Guidelines for Responsible Fisheries, 4. http://www.fao.org html. 
+[diakses 25 September 2019] 
+Minimal menggunakan 5 jurnal ilmiah sebagai referensi (dianjurkan 5-10 tahun 
+terakhir).

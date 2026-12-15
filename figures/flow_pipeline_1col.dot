@@ -1,0 +1,39 @@
+digraph Alur {
+  rankdir=TB;
+  graph [fontname="Helvetica", bgcolor="white", pad="0.08", nodesep=0.16, ranksep=0.26];
+  node [fontname="Helvetica", shape=box, style="rounded,filled", fillcolor="#ffffff", color="#2d3142", penwidth=0.8, fontsize=8, margin="0.10,0.05"];
+  edge [color="#4f5d75", arrowsize=0.5, penwidth=0.8];
+
+  mulai [label="Mulai", shape=oval, style="filled", fillcolor="#e6e6e6", penwidth=0.8];
+
+  d1 [label="Tahap 1 · Penyiapan data\nKorpus: 6.236 ayat, 114 surah\n(terjemahan, tafsir wajiz, tahlili)", fillcolor="#f5f5f5"];
+  d2 [label="Pasangan pertanyaan-jawaban\n(25.740 baris)"];
+  d3 [label="Resolusi ayat target\n(rujukan surah-ayat / teks Arab)", fillcolor="#bf4520", fontcolor="#ffffff", color="#bf4520", penwidth=1.1];
+  d4 [label="13.576 query + qrels\n(1 ayat relevan per query)"];
+
+  p1 [label="Tahap 2 · Praproses (4 konfigurasi)\nCase folding + normalisasi NFKD\ntokenisasi Latin dan Arab"];
+  p2 [label="Stopword removal (opsional)"];
+  p3 [label="Stemming Latin saja (opsional)"];
+
+  i1 [label="Tahap 3 · Indeks dan pembobotan\nBM25: grid 4 x 5, k1 (0,9-2,0) x b (0-1)", fillcolor="#fdf1ec", color="#bf4520", penwidth=1.1];
+  i2 [label="TF-IDF cosine (baseline)"];
+
+  e1 [label="Tahap 4 · Evaluasi dan analisis\nMAP, nDCG@10, MRR@10, Recall@100"];
+  e2 [label="Uji Wilcoxon optimal vs default"];
+  e3 [label="Analisis kesalahan\n(overlap leksikal, tipe query)"];
+
+  selesai [label="Selesai", shape=oval, style="filled", fillcolor="#e6e6e6", penwidth=0.8];
+
+  mulai -> d1;
+  d1 -> d3 [style=dashed];
+  d2 -> d3 [style=dashed];
+  d3 -> d4;
+  d4 -> p1;
+  p1 -> p2 -> p3;
+  p3 -> i1 [color="#bf4520", penwidth=1.1];
+  p3 -> i2;
+  i1 -> e1 [color="#bf4520", penwidth=1.1];
+  i2 -> e1;
+  e1 -> e2 -> e3;
+  e3 -> selesai;
+}

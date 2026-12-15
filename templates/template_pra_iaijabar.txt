@@ -1,0 +1,92 @@
+# Judul Paper Anda di PRA (TNR 20, Bold, Center)
+URL: https://pra.iaijabar.or.id/wp-content/uploads/Template-Fullpaper-PRA.docx.pdf
+
+## Judul Paper Anda di PRA (TNR 20, Bold, Center)
+
+Nama Penulis Pertama Afiliasi e-mail address
+
+Penulis Paper Kedua afiliasi e-mail address
+
+Penulis Paper Ketiga Afiliasi e-mail address
+
+atau
+
+Nama Penulis Paper Pertama Afiliasi e-mail address
+
+Nama Penulis Kedua Afiliasi e-mail address
+
+Nama Penulis Paper Ketiga Affiliation e-mail address
+
+Nama Penulis Keempat Afiliasi e-mail address
+
+Abstract (in English, Bold, Italic, TNR 12): Description in English, Italic, TNR 12, Justify. 
+Include research problem(s), objective(s), method, finding(s), and contributions. Abstract 
+should consist of 150-400 words. Abstract is followed by at least four keywords for easier 
+alphabetical listing. 
+Keywords (in English, Bold, TNR 12): (in English, Italic, TNR 12, Justify) first keyword, 
+second keyword, third keyword, fourth keyword (do not use ‘and’ or ‘point’) 
+Atau 
+Abstrak (in Indonesia, Bold, Italic, TNR 12):Deskripsi dalam bahasa Indonesia, cetak 
+miring, TNR 12, rata kanan kiri. Deskripsi abstrak ini sama dengan abstrak berbahasa 
+Inggris, dan terdiri dari 150-400 kata. 
+Kata Kunci (Indonesia, Cetak Tebal, TNR 12): (dalam bahasa Indonesia, cetak miring, 
+TNR 12, rata kanan-kiri) kata kunci pertama, kata kunci kedua, kata kunci ketiga, kata kunci 
+keempat (tidak diperkenankan menggunakan kata penghubung ‘dan’ serta tidak diakhiri 
+dengan ‘tanda titik’) 
+
+Perhatian: Jika paper Anda dalam bahasa Indonesia, siapkan abstract dalam bahasa Inggris. Sebaliknya, jika paper Anda dalam bahasa Inggris, siapkan abstract dalam bahasa Indonesia.
+
+1. Pendahuluan (TNR 12, Bold) 
+(TNR 11, Justify) Meliputi motivasi penelitian, latar belakang, pertanyaan dan tujuan penelitian. 
+Pastikan penulisan dalam bentuk format artikel. 
+2. Kajian Teoritis dan Pengembangan Hipotesis (TNR 12, Bold, Capitalize Each 
+Word) 
+(TNR 11, Justify) (jika ada) untuk menjelaskan kerangka teori yang digunakan sebagai landasan 
+logis untuk mengembangkan hipotesis atau proposisi penelitian dan model penelitian. 
+2.1. (TNR 11, Italic, Capitalize Each Word) 
+Uraian. TNR 11, Justify. 
+H1. Hipotesis 1. (Description: Italic, TNR 11, Justify) 
+2.2. (TNR 11, Italic, Capitalize Each Word) 
+Uraian. TNR 11, Justify. 
+H2. Hipotesis 2. (Description: Italic, TNR 11, Justify) 
+H3. Hipotesis 3. (Description: Italic, TNR 11, Justify) 
+2.3. 
+dst. 
+3. Metode Penelitian (TNR 12, Bold, Capitalize Each Word) 
+(TNR 11, Justify) menjelaskan pendekatan yang digunakan dalam pemilihan dan pengumpulan, 
+pengukuran, operasionalisasi variabel dan metode analisis. 
+3.1. (TNR 11, Italic, Capitalize Each Word) 
+Uraian. TNR 11, Justify. Uraian dapat disertai tabel, persamaan,atau gambar. 
+Gambar 1. 
+Judul: TNR 11, Justify 
+Isi: TNR 10, Justify 
+
+3.2. (TNR 11, Italic, Capitalize Each Word) 
+dst. 
+4. Hasil (TNR 12, Bold, Capitalize Each Word) (TNR 11, Justify) menyajikan hasil/temuan penelitian. 4.1. (TNR 11, Italic, Capitalize Each Word) Uraian. TNR 11, Justify. Uraian dapat disertai tabel, persamaan,atau gambar. Gambar 2. Title: TNR 11, Justify Contents: TNR 10, Justify 4.2. (TNR 11, Italic, Capitalize Each Word) Uraian. TNR 11, Justify. Uraian dapat disertai tabel, persamaan,atau gambar. Tabel 2. Title: TNR 11, Justify Contents: TNR 10, Justify 4.3. Dst. 
+5. Simpulan, Implikasi, dan Keterbatasan (TNR 12, Bold, Capitalize Each Word) (TNR 11, Justify) untuk memberikan ringkasan temuan penelitian, implikasi, dan saran untuk penelitian masa depan. 5.1. (TNR 11, Italic, Capitalize Each Word) Uraian. TNR 11, Justify. 5.2. (TNR 11, Italic, Capitalize Each Word) Uraian. TNR 11, Justify. dst. 
+
+Reference (TNR 11, Bold) 
+TNR 10. Single Space. Only references cited in the paper that may be stated in this part and all cited references 
+should be stated here. Author should write write the reference using the following guidelines: 
+a. References should be listed in an alphabetical order of the author’s last name or the institution’s name. 
+b. References should be stated with the following order: author(s) name, publication year, title of the 
+paper or textbook, name of the journal or publisher and page number. Examples: 
+American Accounting Association, Committee on Concepts and Standards for External Financial Reports. 1977. 
+Statement on Accounting Theory and Theory Acceptance. Sarasota, FL: AAA. 
+Demski, J. S., and D. E. M. Sappington. 1989. Hierarchical structure and responsibility accounting, Journal of 
+Accounting Research 27 (Spring): 40-58. 
+Dye, R. B., and R. Magee. 1989. Contigent fees for audit firms. Working paper, Northwestern University, 
+Evansto, IL. 
+Indriantoro, N. 1993. The Ef ect of Participative Budgeting on Job Performance and Job Satisfaction with Locus 
+of Control and Cultural Dimensions as Moderating Variables. Ph.D. Dissertation. University of 
+Kentucky, Lexington. 
+Naim, A. 1997. Analysis of The Use of Accounting Product Costs In Oligopolistic Pricing Decisions. Jurnal 
+Ekonomi dan Bisnis Indonesia 12 (3): 43-50. 
+Porcano, T. M. 1984a. Distributive Justice and Tax Policy. The Accounting Review 59 (4): 619-636. 
+————————. 1984b. The Perceived Effects of Tax Policy on Corporate Investment Intentions. The 
+Journal of the American Taxation Association 6 (Fall): 7-19. 
+Pyndyk, R. S. and D. L. Rubinfield. 1987. Econometric Models & Economic Forecasts, 3rd ed. NY: 
+McGraw-Hill Publishing, Inc. 
+Appendix (TNR 11, Bold) 
+Contents: TNR 10
